@@ -1,0 +1,1 @@
+SELECT * FROM albiondata.items WHERE price NOT NULL;

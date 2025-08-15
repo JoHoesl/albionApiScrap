@@ -1,0 +1,1 @@
+INSERT INTO albiondata.items (item_name, quality, price) VALUES (:item_name, :quality, ROW(:price, :city, current_timestamp))

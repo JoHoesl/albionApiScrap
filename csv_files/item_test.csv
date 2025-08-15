@@ -1,0 +1,24 @@
+Line_Number,Item_ID,Item_Name
+529,T2_POTION_HEAL,Minor Healing Potion
+530,T2_POTION_HEAL@1,Minor Healing Potion
+531,T2_POTION_HEAL@2,Minor Healing Potion
+532,T2_POTION_HEAL@3,Minor Healing Potion
+533,T4_POTION_HEAL,Healing Potion
+534,T4_POTION_HEAL@1,Healing Potion
+535,T4_POTION_HEAL@2,Healing Potion
+536,T4_POTION_HEAL@3,Healing Potion
+537,T6_POTION_HEAL,Major Healing Potion
+538,T6_POTION_HEAL@1,Major Healing Potion
+539,T6_POTION_HEAL@2,Major Healing Potion
+540,T6_POTION_HEAL@3,Major Healing Potion
+541,T2_POTION_ENERGY,Minor Energy Potion
+542,T2_POTION_ENERGY@1,Minor Energy Potion
+543,T2_POTION_ENERGY@2,Minor Energy Potion
+544,T2_POTION_ENERGY@3,Minor Energy Potion
+545,T4_POTION_ENERGY,Energy Potion
+546,T4_POTION_ENERGY@1,Energy Potion
+547,T4_POTION_ENERGY@2,Energy Potion
+548,T4_POTION_ENERGY@3,Energy Potion
+549,T6_POTION_ENERGY,Major Energy Potion
+550,T6_POTION_ENERGY@1,Major Energy Potion
+551,T6_POTION_ENERGY@2,Major Energy Potion

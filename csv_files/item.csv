@@ -1,0 +1,633 @@
+Line_Number,Item_ID,Item_Name
+529,T2_POTION_HEAL,Minor Healing Potion
+530,T2_POTION_HEAL@1,Minor Healing Potion
+531,T2_POTION_HEAL@2,Minor Healing Potion
+532,T2_POTION_HEAL@3,Minor Healing Potion
+533,T4_POTION_HEAL,Healing Potion
+534,T4_POTION_HEAL@1,Healing Potion
+535,T4_POTION_HEAL@2,Healing Potion
+536,T4_POTION_HEAL@3,Healing Potion
+537,T6_POTION_HEAL,Major Healing Potion
+538,T6_POTION_HEAL@1,Major Healing Potion
+539,T6_POTION_HEAL@2,Major Healing Potion
+540,T6_POTION_HEAL@3,Major Healing Potion
+541,T2_POTION_ENERGY,Minor Energy Potion
+542,T2_POTION_ENERGY@1,Minor Energy Potion
+543,T2_POTION_ENERGY@2,Minor Energy Potion
+544,T2_POTION_ENERGY@3,Minor Energy Potion
+545,T4_POTION_ENERGY,Energy Potion
+546,T4_POTION_ENERGY@1,Energy Potion
+547,T4_POTION_ENERGY@2,Energy Potion
+548,T4_POTION_ENERGY@3,Energy Potion
+549,T6_POTION_ENERGY,Major Energy Potion
+550,T6_POTION_ENERGY@1,Major Energy Potion
+551,T6_POTION_ENERGY@2,Major Energy Potion
+552,T6_POTION_ENERGY@3,Major Energy Potion
+553,T3_POTION_REVIVE,Minor Gigantify Potion
+554,T3_POTION_REVIVE@1,Minor Gigantify Potion
+555,T3_POTION_REVIVE@2,Minor Gigantify Potion
+556,T3_POTION_REVIVE@3,Minor Gigantify Potion
+557,T5_POTION_REVIVE,Gigantify Potion
+558,T5_POTION_REVIVE@1,Gigantify Potion
+559,T5_POTION_REVIVE@2,Gigantify Potion
+560,T5_POTION_REVIVE@3,Gigantify Potion
+561,T7_POTION_REVIVE,Major Gigantify Potion
+562,T7_POTION_REVIVE@1,Major Gigantify Potion
+563,T7_POTION_REVIVE@2,Major Gigantify Potion
+564,T7_POTION_REVIVE@3,Major Gigantify Potion
+565,T3_POTION_STONESKIN,Minor Resistance Potion
+566,T3_POTION_STONESKIN@1,Minor Resistance Potion
+567,T3_POTION_STONESKIN@2,Minor Resistance Potion
+568,T3_POTION_STONESKIN@3,Minor Resistance Potion
+569,T5_POTION_STONESKIN,Resistance Potion
+570,T5_POTION_STONESKIN@1,Resistance Potion
+571,T5_POTION_STONESKIN@2,Resistance Potion
+572,T5_POTION_STONESKIN@3,Resistance Potion
+573,T7_POTION_STONESKIN,Major Resistance Potion
+574,T7_POTION_STONESKIN@1,Major Resistance Potion
+575,T7_POTION_STONESKIN@2,Major Resistance Potion
+576,T7_POTION_STONESKIN@3,Major Resistance Potion
+577,T3_POTION_SLOWFIELD,Minor Sticky Potion
+578,T3_POTION_SLOWFIELD@1,Minor Sticky Potion
+579,T3_POTION_SLOWFIELD@2,Minor Sticky Potion
+580,T3_POTION_SLOWFIELD@3,Minor Sticky Potion
+581,T5_POTION_SLOWFIELD,Sticky Potion
+582,T5_POTION_SLOWFIELD@1,Sticky Potion
+583,T5_POTION_SLOWFIELD@2,Sticky Potion
+584,T5_POTION_SLOWFIELD@3,Sticky Potion
+585,T7_POTION_SLOWFIELD,Major Sticky Potion
+586,T7_POTION_SLOWFIELD@1,Major Sticky Potion
+587,T7_POTION_SLOWFIELD@2,Major Sticky Potion
+588,T7_POTION_SLOWFIELD@3,Major Sticky Potion
+589,T4_POTION_COOLDOWN,Minor Poison Potion
+590,T4_POTION_COOLDOWN@1,Minor Poison Potion
+591,T4_POTION_COOLDOWN@2,Minor Poison Potion
+592,T4_POTION_COOLDOWN@3,Minor Poison Potion
+593,T6_POTION_COOLDOWN,Poison Potion
+594,T6_POTION_COOLDOWN@1,Poison Potion
+595,T6_POTION_COOLDOWN@2,Poison Potion
+596,T6_POTION_COOLDOWN@3,Poison Potion
+597,T8_POTION_COOLDOWN,Major Poison Potion
+598,T8_POTION_COOLDOWN@1,Major Poison Potion
+599,T8_POTION_COOLDOWN@2,Major Poison Potion
+600,T8_POTION_COOLDOWN@3,Major Poison Potion
+601,T8_POTION_CLEANSE,Invisibility Potion
+602,T8_POTION_CLEANSE@1,Invisibility Potion
+603,T8_POTION_CLEANSE@2,Invisibility Potion
+604,T8_POTION_CLEANSE@3,Invisibility Potion
+605,T3_POTION_MOB_RESET,Minor Calming Potion
+606,T3_POTION_MOB_RESET@1,Minor Calming Potion
+607,T3_POTION_MOB_RESET@2,Minor Calming Potion
+608,T3_POTION_MOB_RESET@3,Minor Calming Potion
+609,T5_POTION_MOB_RESET,Calming Potion
+610,T5_POTION_MOB_RESET@1,Calming Potion
+611,T5_POTION_MOB_RESET@2,Calming Potion
+612,T5_POTION_MOB_RESET@3,Calming Potion
+613,T7_POTION_MOB_RESET,Major Calming Potion
+614,T7_POTION_MOB_RESET@1,Major Calming Potion
+615,T7_POTION_MOB_RESET@2,Major Calming Potion
+616,T7_POTION_MOB_RESET@3,Major Calming Potion
+617,T3_POTION_CLEANSE2,Minor Cleansing Potion
+618,T3_POTION_CLEANSE2@1,Minor Cleansing Potion
+619,T3_POTION_CLEANSE2@2,Minor Cleansing Potion
+620,T3_POTION_CLEANSE2@3,Minor Cleansing Potion
+621,T5_POTION_CLEANSE2,Cleansing Potion
+622,T5_POTION_CLEANSE2@1,Cleansing Potion
+623,T5_POTION_CLEANSE2@2,Cleansing Potion
+624,T5_POTION_CLEANSE2@3,Cleansing Potion
+625,T7_POTION_CLEANSE2,Major Cleansing Potion
+626,T7_POTION_CLEANSE2@1,Major Cleansing Potion
+627,T7_POTION_CLEANSE2@2,Major Cleansing Potion
+628,T7_POTION_CLEANSE2@3,Major Cleansing Potion
+629,T3_POTION_ACID,Minor Acid Potion
+630,T3_POTION_ACID@1,Minor Acid Potion
+631,T3_POTION_ACID@2,Minor Acid Potion
+632,T3_POTION_ACID@3,Minor Acid Potion
+633,T5_POTION_ACID,Acid Potion
+634,T5_POTION_ACID@1,Acid Potion
+635,T5_POTION_ACID@2,Acid Potion
+636,T5_POTION_ACID@3,Acid Potion
+637,T7_POTION_ACID,Major Acid Potion
+638,T7_POTION_ACID@1,Major Acid Potion
+639,T7_POTION_ACID@2,Major Acid Potion
+640,T7_POTION_ACID@3,Major Acid Potion
+641,T4_POTION_BERSERK,Minor Berserk Potion
+642,T4_POTION_BERSERK@1,Minor Berserk Potion
+643,T4_POTION_BERSERK@2,Minor Berserk Potion
+644,T4_POTION_BERSERK@3,Minor Berserk Potion
+645,T6_POTION_BERSERK,Berserk Potion
+646,T6_POTION_BERSERK@1,Berserk Potion
+647,T6_POTION_BERSERK@2,Berserk Potion
+648,T6_POTION_BERSERK@3,Berserk Potion
+649,T8_POTION_BERSERK,Major Berserk Potion
+650,T8_POTION_BERSERK@1,Major Berserk Potion
+651,T8_POTION_BERSERK@2,Major Berserk Potion
+652,T8_POTION_BERSERK@3,Major Berserk Potion
+653,T4_POTION_LAVA,Minor Hellfire Potion
+654,T4_POTION_LAVA@1,Minor Hellfire Potion
+655,T4_POTION_LAVA@2,Minor Hellfire Potion
+656,T4_POTION_LAVA@3,Minor Hellfire Potion
+657,T6_POTION_LAVA,Hellfire Potion
+658,T6_POTION_LAVA@1,Hellfire Potion
+659,T6_POTION_LAVA@2,Hellfire Potion
+660,T6_POTION_LAVA@3,Hellfire Potion
+661,T8_POTION_LAVA,Major Hellfire Potion
+662,T8_POTION_LAVA@1,Major Hellfire Potion
+663,T8_POTION_LAVA@2,Major Hellfire Potion
+664,T8_POTION_LAVA@3,Major Hellfire Potion
+665,T4_POTION_GATHER,Minor Gathering Potion
+666,T4_POTION_GATHER@1,Minor Gathering Potion
+667,T4_POTION_GATHER@2,Minor Gathering Potion
+668,T4_POTION_GATHER@3,Minor Gathering Potion
+669,T6_POTION_GATHER,Gathering Potion
+670,T6_POTION_GATHER@1,Gathering Potion
+671,T6_POTION_GATHER@2,Gathering Potion
+672,T6_POTION_GATHER@3,Gathering Potion
+673,T8_POTION_GATHER,Major Gathering Potion
+674,T8_POTION_GATHER@1,Major Gathering Potion
+675,T8_POTION_GATHER@2,Major Gathering Potion
+676,T8_POTION_GATHER@3,Major Gathering Potion
+677,T4_POTION_TORNADO,Minor Tornado in a Bottle
+678,T4_POTION_TORNADO@1,Minor Tornado in a Bottle
+679,T4_POTION_TORNADO@2,Minor Tornado in a Bottle
+680,T4_POTION_TORNADO@3,Minor Tornado in a Bottle
+681,T6_POTION_TORNADO,Tornado in a Bottle
+682,T6_POTION_TORNADO@1,Tornado in a Bottle
+683,T6_POTION_TORNADO@2,Tornado in a Bottle
+684,T6_POTION_TORNADO@3,Tornado in a Bottle
+685,T8_POTION_TORNADO,Major Tornado in a Bottle
+686,T8_POTION_TORNADO@1,Major Tornado in a Bottle
+687,T8_POTION_TORNADO@2,Major Tornado in a Bottle
+688,T8_POTION_TORNADO@3,Major Tornado in a Bottle
+689,T1_WORM,Earthworm
+690,T1_FISHINGBAIT,Simple Fish Bait
+691,T3_FISHINGBAIT,Fancy Fish Bait
+692,T5_FISHINGBAIT,Special Fish Bait
+693,T1_MEAL_GRILLEDFISH,Grilled Fish
+694,T1_MEAL_SEAWEEDSALAD,Seaweed Salad
+695,T1_MEAL_SOUP,Carrot Soup
+696,T1_MEAL_SOUP@1,Carrot Soup
+697,T1_MEAL_SOUP@2,Carrot Soup
+698,T1_MEAL_SOUP@3,Carrot Soup
+699,T3_MEAL_SOUP,Wheat Soup
+700,T3_MEAL_SOUP@1,Wheat Soup
+701,T3_MEAL_SOUP@2,Wheat Soup
+702,T3_MEAL_SOUP@3,Wheat Soup
+703,T5_MEAL_SOUP,Cabbage Soup
+704,T5_MEAL_SOUP@1,Cabbage Soup
+705,T5_MEAL_SOUP@2,Cabbage Soup
+706,T5_MEAL_SOUP@3,Cabbage Soup
+707,T1_MEAL_SOUP_FISH,Greenmoor Clam Soup
+708,T1_MEAL_SOUP_FISH@1,Greenmoor Clam Soup
+709,T1_MEAL_SOUP_FISH@2,Greenmoor Clam Soup
+710,T1_MEAL_SOUP_FISH@3,Greenmoor Clam Soup
+711,T3_MEAL_SOUP_FISH,Murkwater Clam Soup
+712,T3_MEAL_SOUP_FISH@1,Murkwater Clam Soup
+713,T3_MEAL_SOUP_FISH@2,Murkwater Clam Soup
+714,T3_MEAL_SOUP_FISH@3,Murkwater Clam Soup
+715,T5_MEAL_SOUP_FISH,Blackbog Clam Soup
+716,T5_MEAL_SOUP_FISH@1,Blackbog Clam Soup
+717,T5_MEAL_SOUP_FISH@2,Blackbog Clam Soup
+718,T5_MEAL_SOUP_FISH@3,Blackbog Clam Soup
+719,T2_MEAL_SALAD,Bean Salad
+720,T2_MEAL_SALAD@1,Bean Salad
+721,T2_MEAL_SALAD@2,Bean Salad
+722,T2_MEAL_SALAD@3,Bean Salad
+723,T4_MEAL_SALAD,Turnip Salad
+724,T4_MEAL_SALAD@1,Turnip Salad
+725,T4_MEAL_SALAD@2,Turnip Salad
+726,T4_MEAL_SALAD@3,Turnip Salad
+727,T6_MEAL_SALAD,Potato Salad
+728,T6_MEAL_SALAD@1,Potato Salad
+729,T6_MEAL_SALAD@2,Potato Salad
+730,T6_MEAL_SALAD@3,Potato Salad
+731,T2_MEAL_SALAD_FISH,Shallowshore Squid Salad
+732,T2_MEAL_SALAD_FISH@1,Shallowshore Squid Salad
+733,T2_MEAL_SALAD_FISH@2,Shallowshore Squid Salad
+734,T2_MEAL_SALAD_FISH@3,Shallowshore Squid Salad
+735,T4_MEAL_SALAD_FISH,Midwater Octopus Salad
+736,T4_MEAL_SALAD_FISH@1,Midwater Octopus Salad
+737,T4_MEAL_SALAD_FISH@2,Midwater Octopus Salad
+738,T4_MEAL_SALAD_FISH@3,Midwater Octopus Salad
+739,T6_MEAL_SALAD_FISH,Deepwater Kraken Salad
+740,T6_MEAL_SALAD_FISH@1,Deepwater Kraken Salad
+741,T6_MEAL_SALAD_FISH@2,Deepwater Kraken Salad
+742,T6_MEAL_SALAD_FISH@3,Deepwater Kraken Salad
+743,T3_MEAL_PIE,Chicken Pie
+744,T3_MEAL_PIE@1,Chicken Pie
+745,T3_MEAL_PIE@2,Chicken Pie
+746,T3_MEAL_PIE@3,Chicken Pie
+747,T5_MEAL_PIE,Goose Pie
+748,T5_MEAL_PIE@1,Goose Pie
+749,T5_MEAL_PIE@2,Goose Pie
+750,T5_MEAL_PIE@3,Goose Pie
+751,T7_MEAL_PIE,Pork Pie
+752,T7_MEAL_PIE@1,Pork Pie
+753,T7_MEAL_PIE@2,Pork Pie
+754,T7_MEAL_PIE@3,Pork Pie
+755,T3_MEAL_PIE_FISH,Upland Coldeye Pie
+756,T3_MEAL_PIE_FISH@1,Upland Coldeye Pie
+757,T3_MEAL_PIE_FISH@2,Upland Coldeye Pie
+758,T3_MEAL_PIE_FISH@3,Upland Coldeye Pie
+759,T5_MEAL_PIE_FISH,Mountain Blindeye Pie
+760,T5_MEAL_PIE_FISH@1,Mountain Blindeye Pie
+761,T5_MEAL_PIE_FISH@2,Mountain Blindeye Pie
+762,T5_MEAL_PIE_FISH@3,Mountain Blindeye Pie
+763,T7_MEAL_PIE_FISH,Frostpeak Deadeye Pie
+764,T7_MEAL_PIE_FISH@1,Frostpeak Deadeye Pie
+765,T7_MEAL_PIE_FISH@2,Frostpeak Deadeye Pie
+766,T7_MEAL_PIE_FISH@3,Frostpeak Deadeye Pie
+767,T3_MEAL_OMELETTE,Chicken Omelette
+768,T3_MEAL_OMELETTE@1,Chicken Omelette
+769,T3_MEAL_OMELETTE@2,Chicken Omelette
+770,T3_MEAL_OMELETTE@3,Chicken Omelette
+771,T5_MEAL_OMELETTE,Goose Omelette
+772,T5_MEAL_OMELETTE@1,Goose Omelette
+773,T5_MEAL_OMELETTE@2,Goose Omelette
+774,T5_MEAL_OMELETTE@3,Goose Omelette
+775,T7_MEAL_OMELETTE,Pork Omelette
+776,T7_MEAL_OMELETTE@1,Pork Omelette
+777,T7_MEAL_OMELETTE@2,Pork Omelette
+778,T7_MEAL_OMELETTE@3,Pork Omelette
+779,T3_MEAL_OMELETTE_FISH,Lowriver Crab Omelette
+780,T3_MEAL_OMELETTE_FISH@1,Lowriver Crab Omelette
+781,T3_MEAL_OMELETTE_FISH@2,Lowriver Crab Omelette
+782,T3_MEAL_OMELETTE_FISH@3,Lowriver Crab Omelette
+783,T5_MEAL_OMELETTE_FISH,Drybrook Crab Omelette
+784,T5_MEAL_OMELETTE_FISH@1,Drybrook Crab Omelette
+785,T5_MEAL_OMELETTE_FISH@2,Drybrook Crab Omelette
+786,T5_MEAL_OMELETTE_FISH@3,Drybrook Crab Omelette
+787,T7_MEAL_OMELETTE_FISH,Dusthole Crab Omelette
+788,T7_MEAL_OMELETTE_FISH@1,Dusthole Crab Omelette
+789,T7_MEAL_OMELETTE_FISH@2,Dusthole Crab Omelette
+790,T7_MEAL_OMELETTE_FISH@3,Dusthole Crab Omelette
+791,T3_MEAL_OMELETTE_AVALON,Avalonian Chicken Omelette
+792,T3_MEAL_OMELETTE_AVALON@1,Avalonian Chicken Omelette
+793,T3_MEAL_OMELETTE_AVALON@2,Avalonian Chicken Omelette
+794,T3_MEAL_OMELETTE_AVALON@3,Avalonian Chicken Omelette
+795,T5_MEAL_OMELETTE_AVALON,Avalonian Goose Omelette
+796,T5_MEAL_OMELETTE_AVALON@1,Avalonian Goose Omelette
+797,T5_MEAL_OMELETTE_AVALON@2,Avalonian Goose Omelette
+798,T5_MEAL_OMELETTE_AVALON@3,Avalonian Goose Omelette
+799,T7_MEAL_OMELETTE_AVALON,Avalonian Pork Omelette
+800,T7_MEAL_OMELETTE_AVALON@1,Avalonian Pork Omelette
+801,T7_MEAL_OMELETTE_AVALON@2,Avalonian Pork Omelette
+802,T7_MEAL_OMELETTE_AVALON@3,Avalonian Pork Omelette
+803,T4_MEAL_STEW,Goat Stew
+804,T4_MEAL_STEW@1,Goat Stew
+805,T4_MEAL_STEW@2,Goat Stew
+806,T4_MEAL_STEW@3,Goat Stew
+807,T6_MEAL_STEW,Mutton Stew
+808,T6_MEAL_STEW@1,Mutton Stew
+809,T6_MEAL_STEW@2,Mutton Stew
+810,T6_MEAL_STEW@3,Mutton Stew
+811,T8_MEAL_STEW,Beef Stew
+812,T8_MEAL_STEW@1,Beef Stew
+813,T8_MEAL_STEW@2,Beef Stew
+814,T8_MEAL_STEW@3,Beef Stew
+815,T4_MEAL_STEW_FISH,Greenriver Eel Stew
+816,T4_MEAL_STEW_FISH@1,Greenriver Eel Stew
+817,T4_MEAL_STEW_FISH@2,Greenriver Eel Stew
+818,T4_MEAL_STEW_FISH@3,Greenriver Eel Stew
+819,T6_MEAL_STEW_FISH,Redspring Eel Stew
+820,T6_MEAL_STEW_FISH@1,Redspring Eel Stew
+821,T6_MEAL_STEW_FISH@2,Redspring Eel Stew
+822,T6_MEAL_STEW_FISH@3,Redspring Eel Stew
+823,T8_MEAL_STEW_FISH,Deadwater Eel Stew
+824,T8_MEAL_STEW_FISH@1,Deadwater Eel Stew
+825,T8_MEAL_STEW_FISH@2,Deadwater Eel Stew
+826,T8_MEAL_STEW_FISH@3,Deadwater Eel Stew
+827,T4_MEAL_STEW_AVALON,Avalonian Goat Stew
+828,T4_MEAL_STEW_AVALON@1,Avalonian Goat Stew
+829,T4_MEAL_STEW_AVALON@2,Avalonian Goat Stew
+830,T4_MEAL_STEW_AVALON@3,Avalonian Goat Stew
+831,T6_MEAL_STEW_AVALON,Avalonian Mutton Stew
+832,T6_MEAL_STEW_AVALON@1,Avalonian Mutton Stew
+833,T6_MEAL_STEW_AVALON@2,Avalonian Mutton Stew
+834,T6_MEAL_STEW_AVALON@3,Avalonian Mutton Stew
+835,T8_MEAL_STEW_AVALON,Avalonian Beef Stew
+836,T8_MEAL_STEW_AVALON@1,Avalonian Beef Stew
+837,T8_MEAL_STEW_AVALON@2,Avalonian Beef Stew
+838,T8_MEAL_STEW_AVALON@3,Avalonian Beef Stew
+839,T4_MEAL_SANDWICH,Goat Sandwich
+840,T4_MEAL_SANDWICH@1,Goat Sandwich
+841,T4_MEAL_SANDWICH@2,Goat Sandwich
+842,T4_MEAL_SANDWICH@3,Goat Sandwich
+843,T6_MEAL_SANDWICH,Mutton Sandwich
+844,T6_MEAL_SANDWICH@1,Mutton Sandwich
+845,T6_MEAL_SANDWICH@2,Mutton Sandwich
+846,T6_MEAL_SANDWICH@3,Mutton Sandwich
+847,T8_MEAL_SANDWICH,Beef Sandwich
+848,T8_MEAL_SANDWICH@1,Beef Sandwich
+849,T8_MEAL_SANDWICH@2,Beef Sandwich
+850,T8_MEAL_SANDWICH@3,Beef Sandwich
+851,T4_MEAL_SANDWICH_FISH,Stonestream Lurcher Sandwich
+852,T4_MEAL_SANDWICH_FISH@1,Stonestream Lurcher Sandwich
+853,T4_MEAL_SANDWICH_FISH@2,Stonestream Lurcher Sandwich
+854,T4_MEAL_SANDWICH_FISH@3,Stonestream Lurcher Sandwich
+855,T6_MEAL_SANDWICH_FISH,Rushwater Lurcher Sandwich
+856,T6_MEAL_SANDWICH_FISH@1,Rushwater Lurcher Sandwich
+857,T6_MEAL_SANDWICH_FISH@2,Rushwater Lurcher Sandwich
+858,T6_MEAL_SANDWICH_FISH@3,Rushwater Lurcher Sandwich
+859,T8_MEAL_SANDWICH_FISH,Thunderfall Lurcher Sandwich
+860,T8_MEAL_SANDWICH_FISH@1,Thunderfall Lurcher Sandwich
+861,T8_MEAL_SANDWICH_FISH@2,Thunderfall Lurcher Sandwich
+862,T8_MEAL_SANDWICH_FISH@3,Thunderfall Lurcher Sandwich
+863,T4_MEAL_SANDWICH_AVALON,Avalonian Goat Sandwich
+864,T4_MEAL_SANDWICH_AVALON@1,Avalonian Goat Sandwich
+865,T4_MEAL_SANDWICH_AVALON@2,Avalonian Goat Sandwich
+866,T4_MEAL_SANDWICH_AVALON@3,Avalonian Goat Sandwich
+867,T6_MEAL_SANDWICH_AVALON,Avalonian Mutton Sandwich
+868,T6_MEAL_SANDWICH_AVALON@1,Avalonian Mutton Sandwich
+869,T6_MEAL_SANDWICH_AVALON@2,Avalonian Mutton Sandwich
+870,T6_MEAL_SANDWICH_AVALON@3,Avalonian Mutton Sandwich
+871,T8_MEAL_SANDWICH_AVALON,Avalonian Beef Sandwich
+872,T8_MEAL_SANDWICH_AVALON@1,Avalonian Beef Sandwich
+873,T8_MEAL_SANDWICH_AVALON@2,Avalonian Beef Sandwich
+874,T8_MEAL_SANDWICH_AVALON@3,Avalonian Beef Sandwich
+875,T3_MEAL_ROAST,Roast Chicken
+876,T3_MEAL_ROAST@1,Roast Chicken
+877,T3_MEAL_ROAST@2,Roast Chicken
+878,T3_MEAL_ROAST@3,Roast Chicken
+879,T5_MEAL_ROAST,Roast Goose
+880,T5_MEAL_ROAST@1,Roast Goose
+881,T5_MEAL_ROAST@2,Roast Goose
+882,T5_MEAL_ROAST@3,Roast Goose
+883,T7_MEAL_ROAST,Roast Pork
+884,T7_MEAL_ROAST@1,Roast Pork
+885,T7_MEAL_ROAST@2,Roast Pork
+886,T7_MEAL_ROAST@3,Roast Pork
+887,T3_MEAL_ROAST_FISH,Roasted Whitefog Snapper
+888,T3_MEAL_ROAST_FISH@1,Roasted Whitefog Snapper
+889,T3_MEAL_ROAST_FISH@2,Roasted Whitefog Snapper
+890,T3_MEAL_ROAST_FISH@3,Roasted Whitefog Snapper
+891,T5_MEAL_ROAST_FISH,Roasted Clearhaze Snapper
+892,T5_MEAL_ROAST_FISH@1,Roasted Clearhaze Snapper
+893,T5_MEAL_ROAST_FISH@2,Roasted Clearhaze Snapper
+894,T5_MEAL_ROAST_FISH@3,Roasted Clearhaze Snapper
+895,T7_MEAL_ROAST_FISH,Roasted Puremist Snapper
+896,T7_MEAL_ROAST_FISH@1,Roasted Puremist Snapper
+897,T7_MEAL_ROAST_FISH@2,Roasted Puremist Snapper
+898,T7_MEAL_ROAST_FISH@3,Roasted Puremist Snapper
+899,T3_MEAT,Raw Chicken
+900,T4_MEAT,Raw Goat
+901,T5_MEAT,Raw Goose
+902,T6_MEAT,Raw Mutton
+903,T7_MEAT,Raw Pork
+904,T8_MEAT,Raw Beef
+905,T4_BUTTER,Goat's Butter
+906,T6_BUTTER,Sheep's Butter
+907,T8_BUTTER,Cow's Butter
+908,T6_ALCOHOL,Potato Schnapps
+909,T7_ALCOHOL,Corn Hooch
+910,T8_ALCOHOL,
+911,T4_BREAD,Bread
+912,T3_FLOUR,Flour
+913,T1_WOOD,Rough Logs
+914,T2_WOOD,Birch Logs
+915,T3_WOOD,Chestnut Logs
+916,T4_WOOD,Pine Logs
+917,T5_WOOD,Cedar Logs
+918,T6_WOOD,Bloodoak Logs
+919,T7_WOOD,Ashenbark Logs
+920,T8_WOOD,Whitewood Logs
+921,T4_WOOD_LEVEL1@1,Uncommon Pine Logs
+922,T5_WOOD_LEVEL1@1,Uncommon Cedar Logs
+923,T6_WOOD_LEVEL1@1,Uncommon Bloodoak Logs
+924,T7_WOOD_LEVEL1@1,Uncommon Ashenbark Logs
+925,T8_WOOD_LEVEL1@1,Uncommon Whitewood Logs
+926,T4_WOOD_LEVEL2@2,Rare Pine Logs
+927,T5_WOOD_LEVEL2@2,Rare Cedar Logs
+928,T6_WOOD_LEVEL2@2,Rare Bloodoak Logs
+929,T7_WOOD_LEVEL2@2,Rare Ashenbark Logs
+930,T8_WOOD_LEVEL2@2,Rare Whitewood Logs
+931,T4_WOOD_LEVEL3@3,Exceptional Pine Logs
+932,T5_WOOD_LEVEL3@3,Exceptional Cedar Logs
+933,T6_WOOD_LEVEL3@3,Exceptional Bloodoak Logs
+934,T7_WOOD_LEVEL3@3,Exceptional Ashenbark Logs
+935,T8_WOOD_LEVEL3@3,Exceptional Whitewood Logs
+936,T4_WOOD_LEVEL4@4,Pristine Pine Logs
+937,T5_WOOD_LEVEL4@4,Pristine Cedar Logs
+938,T6_WOOD_LEVEL4@4,Pristine Bloodoak Logs
+939,T7_WOOD_LEVEL4@4,Pristine Ashenbark Logs
+940,T8_WOOD_LEVEL4@4,Pristine Whitewood Logs
+941,T1_ROCK,Rough Stone
+942,T2_ROCK,Limestone
+943,T3_ROCK,Sandstone
+944,T4_ROCK,Travertine
+945,T5_ROCK,Granite
+946,T6_ROCK,Slate
+947,T7_ROCK,Basalt
+948,T8_ROCK,Marble
+949,T4_ROCK_LEVEL1@1,Uncommon Travertine
+950,T5_ROCK_LEVEL1@1,Uncommon Granite
+951,T6_ROCK_LEVEL1@1,Uncommon Slate
+952,T7_ROCK_LEVEL1@1,Uncommon Basalt
+953,T8_ROCK_LEVEL1@1,Uncommon Marble
+954,T4_ROCK_LEVEL2@2,Rare Travertine
+955,T5_ROCK_LEVEL2@2,Rare Granite
+956,T6_ROCK_LEVEL2@2,Rare Slate
+957,T7_ROCK_LEVEL2@2,Rare Basalt
+958,T8_ROCK_LEVEL2@2,Rare Marble
+959,T4_ROCK_LEVEL3@3,Exceptional Travertine
+960,T5_ROCK_LEVEL3@3,Exceptional Granite
+961,T6_ROCK_LEVEL3@3,Exceptional Slate
+962,T7_ROCK_LEVEL3@3,Exceptional Basalt
+963,T8_ROCK_LEVEL3@3,Exceptional Marble
+964,T2_ORE,Copper Ore
+965,T3_ORE,Tin Ore
+966,T4_ORE,Iron Ore
+967,T5_ORE,Titanium Ore
+968,T6_ORE,Runite Ore
+969,T7_ORE,Meteorite Ore
+970,T8_ORE,Adamantium Ore
+971,T4_ORE_LEVEL1@1,Uncommon Iron Ore
+972,T5_ORE_LEVEL1@1,Uncommon Titanium Ore
+973,T6_ORE_LEVEL1@1,Uncommon Runite Ore
+974,T7_ORE_LEVEL1@1,Uncommon Meteorite Ore
+975,T8_ORE_LEVEL1@1,Uncommon Adamantium Ore
+976,T4_ORE_LEVEL2@2,Rare Iron Ore
+977,T5_ORE_LEVEL2@2,Rare Titanium Ore
+978,T6_ORE_LEVEL2@2,Rare Runite Ore
+979,T7_ORE_LEVEL2@2,Rare Meteorite Ore
+980,T8_ORE_LEVEL2@2,Rare Adamantium Ore
+981,T4_ORE_LEVEL3@3,Exceptional Iron Ore
+982,T5_ORE_LEVEL3@3,Exceptional Titanium Ore
+983,T6_ORE_LEVEL3@3,Exceptional Runite Ore
+984,T7_ORE_LEVEL3@3,Exceptional Meteorite Ore
+985,T8_ORE_LEVEL3@3,Exceptional Adamantium Ore
+986,T4_ORE_LEVEL4@4,Pristine Iron Ore
+987,T5_ORE_LEVEL4@4,Pristine Titanium Ore
+988,T6_ORE_LEVEL4@4,Pristine Runite Ore
+989,T7_ORE_LEVEL4@4,Pristine Meteorite Ore
+990,T8_ORE_LEVEL4@4,Pristine Adamantium Ore
+991,T1_HIDE,Scraps of Hide
+992,T2_HIDE,Rugged Hide
+993,T3_HIDE,Thin Hide
+994,T4_HIDE,Medium Hide
+995,T5_HIDE,Heavy Hide
+996,T6_HIDE,Robust Hide
+997,T7_HIDE,Thick Hide
+998,T8_HIDE,Resilient Hide
+999,T4_HIDE_LEVEL1@1,Uncommon Medium Hide
+1000,T5_HIDE_LEVEL1@1,Uncommon Heavy Hide
+1001,T6_HIDE_LEVEL1@1,Uncommon Robust Hide
+1002,T7_HIDE_LEVEL1@1,Uncommon Thick Hide
+1003,T8_HIDE_LEVEL1@1,Uncommon Resilient Hide
+1004,T4_HIDE_LEVEL2@2,Rare Medium Hide
+1005,T5_HIDE_LEVEL2@2,Rare Heavy Hide
+1006,T6_HIDE_LEVEL2@2,Rare Robust Hide
+1007,T7_HIDE_LEVEL2@2,Rare Thick Hide
+1008,T8_HIDE_LEVEL2@2,Rare Resilient Hide
+1009,T4_HIDE_LEVEL3@3,Exceptional Medium Hide
+1010,T5_HIDE_LEVEL3@3,Exceptional Heavy Hide
+1011,T6_HIDE_LEVEL3@3,Exceptional Robust Hide
+1012,T7_HIDE_LEVEL3@3,Exceptional Thick Hide
+1013,T8_HIDE_LEVEL3@3,Exceptional Resilient Hide
+1014,T4_HIDE_LEVEL4@4,Pristine Medium Hide
+1015,T5_HIDE_LEVEL4@4,Pristine Heavy Hide
+1016,T6_HIDE_LEVEL4@4,Pristine Robust Hide
+1017,T7_HIDE_LEVEL4@4,Pristine Thick Hide
+1018,T8_HIDE_LEVEL4@4,Pristine Resilient Hide
+1019,T2_FIBER,Cotton
+1020,T3_FIBER,Flax
+1021,T4_FIBER,Hemp
+1022,T5_FIBER,Skyflower
+1023,T6_FIBER,Amberleaf Cotton
+1024,T7_FIBER,Sunflax
+1025,T8_FIBER,Ghost Hemp
+1026,T4_FIBER_LEVEL1@1,Uncommon Hemp
+1027,T5_FIBER_LEVEL1@1,Uncommon Skyflower
+1028,T6_FIBER_LEVEL1@1,Uncommon Amberleaf Cotton
+1029,T7_FIBER_LEVEL1@1,Uncommon Sunflax
+1030,T8_FIBER_LEVEL1@1,Uncommon Ghost Hemp
+1031,T4_FIBER_LEVEL2@2,Rare Hemp
+1032,T5_FIBER_LEVEL2@2,Rare Skyflower
+1033,T6_FIBER_LEVEL2@2,Rare Amberleaf Cotton
+1034,T7_FIBER_LEVEL2@2,Rare Sunflax
+1035,T8_FIBER_LEVEL2@2,Rare Ghost Hemp
+1036,T4_FIBER_LEVEL3@3,Exceptional Hemp
+1037,T5_FIBER_LEVEL3@3,Exceptional Skyflower
+1038,T6_FIBER_LEVEL3@3,Exceptional Amberleaf Cotton
+1039,T7_FIBER_LEVEL3@3,Exceptional Sunflax
+1040,T8_FIBER_LEVEL3@3,Exceptional Ghost Hemp
+1041,T4_FIBER_LEVEL4@4,Pristine Hemp
+1042,T5_FIBER_LEVEL4@4,Pristine Skyflower
+1043,T6_FIBER_LEVEL4@4,Pristine Amberleaf Cotton
+1044,T7_FIBER_LEVEL4@4,Pristine Sunflax
+1045,T8_FIBER_LEVEL4@4,Pristine Ghost Hemp
+1046,T2_PLANKS,Birch Planks
+1047,T3_PLANKS,Chestnut Planks
+1048,T4_PLANKS,Pine Planks
+1049,T5_PLANKS,Cedar Planks
+1050,T6_PLANKS,Bloodoak Planks
+1051,T7_PLANKS,Ashenbark Planks
+1052,T8_PLANKS,Whitewood Planks
+1053,T4_PLANKS_LEVEL1@1,Uncommon Pine Planks
+1054,T5_PLANKS_LEVEL1@1,Uncommon Cedar Planks
+1055,T6_PLANKS_LEVEL1@1,Uncommon Bloodoak Planks
+1056,T7_PLANKS_LEVEL1@1,Uncommon Ashenbark Planks
+1057,T8_PLANKS_LEVEL1@1,Uncommon Whitewood Planks
+1058,T4_PLANKS_LEVEL2@2,Rare Pine Planks
+1059,T5_PLANKS_LEVEL2@2,Rare Cedar Planks
+1060,T6_PLANKS_LEVEL2@2,Rare Bloodoak Planks
+1061,T7_PLANKS_LEVEL2@2,Rare Ashenbark Planks
+1062,T8_PLANKS_LEVEL2@2,Rare Whitewood Planks
+1063,T4_PLANKS_LEVEL3@3,Exceptional Pine Planks
+1064,T5_PLANKS_LEVEL3@3,Exceptional Cedar Planks
+1065,T6_PLANKS_LEVEL3@3,Exceptional Bloodoak Planks
+1066,T7_PLANKS_LEVEL3@3,Exceptional Ashenbark Planks
+1067,T8_PLANKS_LEVEL3@3,Exceptional Whitewood Planks
+1068,T4_PLANKS_LEVEL4@4,Pristine Pine Planks
+1069,T5_PLANKS_LEVEL4@4,Pristine Cedar Planks
+1070,T6_PLANKS_LEVEL4@4,Pristine Bloodoak Planks
+1071,T7_PLANKS_LEVEL4@4,Pristine Ashenbark Planks
+1072,T8_PLANKS_LEVEL4@4,Pristine Whitewood Planks
+1073,T2_STONEBLOCK,Limestone Block
+1074,T3_STONEBLOCK,Sandstone Block
+1075,T4_STONEBLOCK,Travertine Block
+1076,T5_STONEBLOCK,Granite Block
+1077,T6_STONEBLOCK,Slate Block
+1078,T7_STONEBLOCK,Basalt Block
+1079,T8_STONEBLOCK,Marble Block
+1080,T2_METALBAR,Copper Bar
+1081,T3_METALBAR,Bronze Bar
+1082,T4_METALBAR,Steel Bar
+1083,T5_METALBAR,Titanium Steel Bar
+1084,T6_METALBAR,Runite Steel Bar
+1085,T7_METALBAR,Meteorite Steel Bar
+1086,T8_METALBAR,Adamantium Steel Bar
+1087,T4_METALBAR_LEVEL1@1,Uncommon Steel Bar
+1088,T5_METALBAR_LEVEL1@1,Uncommon Titanium Steel Bar
+1089,T6_METALBAR_LEVEL1@1,Uncommon Runite Steel Bar
+1090,T7_METALBAR_LEVEL1@1,Uncommon Meteorite Steel Bar
+1091,T8_METALBAR_LEVEL1@1,Uncommon Adamantium Steel Bar
+1092,T4_METALBAR_LEVEL2@2,Rare Steel Bar
+1093,T5_METALBAR_LEVEL2@2,Rare Titanium Steel Bar
+1094,T6_METALBAR_LEVEL2@2,Rare Runite Steel Bar
+1095,T7_METALBAR_LEVEL2@2,Rare Meteorite Steel Bar
+1096,T8_METALBAR_LEVEL2@2,Rare Adamantium Steel Bar
+1097,T4_METALBAR_LEVEL3@3,Exceptional Steel Bar
+1098,T5_METALBAR_LEVEL3@3,Exceptional Titanium Steel Bar
+1099,T6_METALBAR_LEVEL3@3,Exceptional Runite Steel Bar
+1100,T7_METALBAR_LEVEL3@3,Exceptional Meteorite Steel Bar
+1101,T8_METALBAR_LEVEL3@3,Exceptional Adamantium Steel Bar
+1102,T4_METALBAR_LEVEL4@4,Pristine Steel Bar
+1103,T5_METALBAR_LEVEL4@4,Pristine Titanium Steel Bar
+1104,T6_METALBAR_LEVEL4@4,Pristine Runite Steel Bar
+1105,T7_METALBAR_LEVEL4@4,Pristine Meteorite Steel Bar
+1106,T8_METALBAR_LEVEL4@4,Pristine Adamantium Steel Bar
+1107,T2_LEATHER,Stiff Leather
+1108,T3_LEATHER,Thick Leather
+1109,T4_LEATHER,Worked Leather
+1110,T5_LEATHER,Cured Leather
+1111,T6_LEATHER,Hardened Leather
+1112,T7_LEATHER,Reinforced Leather
+1113,T8_LEATHER,Fortified Leather
+1114,T4_LEATHER_LEVEL1@1,Uncommon Worked Leather
+1115,T5_LEATHER_LEVEL1@1,Uncommon Cured Leather
+1116,T6_LEATHER_LEVEL1@1,Uncommon Hardened Leather
+1117,T7_LEATHER_LEVEL1@1,Uncommon Reinforced Leather
+1118,T8_LEATHER_LEVEL1@1,Uncommon Fortified Leather
+1119,T4_LEATHER_LEVEL2@2,Rare Worked Leather
+1120,T5_LEATHER_LEVEL2@2,Rare Cured Leather
+1121,T6_LEATHER_LEVEL2@2,Rare Hardened Leather
+1122,T7_LEATHER_LEVEL2@2,Rare Reinforced Leather
+1123,T8_LEATHER_LEVEL2@2,Rare Fortified Leather
+1124,T4_LEATHER_LEVEL3@3,Exceptional Worked Leather
+1125,T5_LEATHER_LEVEL3@3,Exceptional Cured Leather
+1126,T6_LEATHER_LEVEL3@3,Exceptional Hardened Leather
+1127,T7_LEATHER_LEVEL3@3,Exceptional Reinforced Leather
+1128,T8_LEATHER_LEVEL3@3,Exceptional Fortified Leather
+1129,T4_LEATHER_LEVEL4@4,Pristine Worked Leather
+1130,T5_LEATHER_LEVEL4@4,Pristine Cured Leather
+1131,T6_LEATHER_LEVEL4@4,Pristine Hardened Leather
+1132,T7_LEATHER_LEVEL4@4,Pristine Reinforced Leather
+1133,T8_LEATHER_LEVEL4@4,Pristine Fortified Leather
+1134,T2_CLOTH,Simple Cloth
+1135,T3_CLOTH,Neat Cloth
+1136,T4_CLOTH,Fine Cloth
+1137,T5_CLOTH,Ornate Cloth
+1138,T6_CLOTH,Lavish Cloth
+1139,T7_CLOTH,Opulent Cloth
+1140,T8_CLOTH,Baroque Cloth
+1141,T4_CLOTH_LEVEL1@1,Uncommon Fine Cloth
+1142,T5_CLOTH_LEVEL1@1,Uncommon Ornate Cloth
+1143,T6_CLOTH_LEVEL1@1,Uncommon Lavish Cloth
+1144,T7_CLOTH_LEVEL1@1,Uncommon Opulent Cloth
+1145,T8_CLOTH_LEVEL1@1,Uncommon Baroque Cloth
+1146,T4_CLOTH_LEVEL2@2,Rare Fine Cloth
+1147,T5_CLOTH_LEVEL2@2,Rare Ornate Cloth
+1148,T6_CLOTH_LEVEL2@2,Rare Lavish Cloth
+1149,T7_CLOTH_LEVEL2@2,Rare Opulent Cloth
+1150,T8_CLOTH_LEVEL2@2,Rare Baroque Cloth
+1151,T4_CLOTH_LEVEL3@3,Exceptional Fine Cloth
+1152,T5_CLOTH_LEVEL3@3,Exceptional Ornate Cloth
+1153,T6_CLOTH_LEVEL3@3,Exceptional Lavish Cloth
+1154,T7_CLOTH_LEVEL3@3,Exceptional Opulent Cloth
+1155,T8_CLOTH_LEVEL3@3,Exceptional Baroque Cloth
+1156,T4_CLOTH_LEVEL4@4,Pristine Fine Cloth
+1157,T5_CLOTH_LEVEL4@4,Pristine Ornate Cloth
+1158,T6_CLOTH_LEVEL4@4,Pristine Lavish Cloth
+1159,T7_CLOTH_LEVEL4@4,Pristine Opulent Cloth
+1160,T8_CLOTH_LEVEL4@4,Pristine Baroque Cloth
